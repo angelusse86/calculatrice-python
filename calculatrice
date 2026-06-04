@@ -1,8 +1,33 @@
-print("Bienvenue dans ma calculatrice")
+print("=== Calculatrice Python ===")
+
+print("1. Addition")
+print("2. Soustraction")
+print("3. Multiplication")
+print("4. Division")
+
+choix = input("Choisis une opération : ")
 
 a = float(input("Premier nombre : "))
 b = float(input("Deuxième nombre : "))
 
-resultat = a + b
+if choix == "1":
+    resultat = a + b
+    print("Résultat :", resultat)
 
-print("Résultat :", resultat)
+elif choix == "2":
+    resultat = a - b
+    print("Résultat :", resultat)
+
+elif choix == "3":
+    resultat = a * b
+    print("Résultat :", resultat)
+
+elif choix == "4":
+    if b != 0:
+        resultat = a / b
+        print("Résultat :", resultat)
+    else:
+        print("Erreur : division par zéro impossible.")
+
+else:
+    print("Choix invalide.")
