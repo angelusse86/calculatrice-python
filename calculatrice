@@ -1,0 +1,8 @@
+print("Bienvenue dans ma calculatrice")
+
+a = float(input("Premier nombre : "))
+b = float(input("Deuxième nombre : "))
+
+resultat = a + b
+
+print("Résultat :", resultat)
